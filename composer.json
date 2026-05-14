@@ -1,0 +1,17 @@
+{
+    "name": "aabunasser/book-library",
+    "description": "Simple books library as php assignment",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "a7medabunasser",
+            "email": "aabunasser2000@gmail.com"
+        }
+    ],
+    "require": {}
+}
